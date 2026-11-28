@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/hqyn-shra-furniture-mstaml-hafar-albatin/sitemap.xml
